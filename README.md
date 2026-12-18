@@ -27,7 +27,7 @@
 ### 1. 下载项目
 
 ```bash
-git clone https://github.com/petersofa/xiaohongshu-video-crawler.git
+git clone https://github.com/gokuverse/xiaohongshu-video-crawler.git
 cd xiaohongshu-video-crawler
 ```
 
