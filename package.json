@@ -4,7 +4,8 @@
   "description": "小红书博主视频筛选与下载",
   "main": "crawler.js",
   "scripts": {
-    "start": "node crawler.js"
+    "start": "node crawler.js",
+    "test": "node --test"
   },
   "keywords": [],
   "author": "",
